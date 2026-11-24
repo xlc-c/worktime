@@ -114,6 +114,10 @@ needs a separate ArkTS client).
 
 ## Build from source (developers)
 
+> Handing this repo to another person or AI? Start with [docs/REPRODUCE.md](docs/REPRODUCE.md)
+> — architecture, data contracts, exact commands, CI and the pitfalls we already hit.
+
+
 ```bat
 python -m unittest discover -s tests -p "test_*.py" -v
 python -m wt.cli simulate --date 2026-11-06 --days 5
